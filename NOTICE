@@ -1,0 +1,4 @@
+This entry vendors min2phase.js by Chen Shuang (cs0x7f), a JavaScript port of
+min2phase, itself implementing Herbert Kociemba's two-phase algorithm.
+https://github.com/cs0x7f/min2phase.js — GPL-3.0, unmodified except for being
+loaded as a module.
